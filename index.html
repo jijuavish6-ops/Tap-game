@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Tap Game</title>
+</head>
+<body style="text-align:center; font-family:sans-serif;">
+  <h1>Tap Game</h1>
+  <h2 id="score">0</h2>
+  <button onclick="tap()" style="font-size:30px;">TAP</button>
+
+  <script>
+    let score = 0;
+    function tap() {
+      score++;
+      document.getElementById("score").innerText = score;
+    }
+  </script>
+</body>
+</html> 
